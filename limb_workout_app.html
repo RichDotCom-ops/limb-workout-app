@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a3e635">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="LIMB">
+<meta name="description" content="Your three-day push, pull, legs workout companion.">
+<title>LIMB — Your training week</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23a3e635'/%3E%3Cpath d='M18 14v36h29' fill='none' stroke='%23151b12' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='42' fill='%23a3e635'/%3E%3Cpath d='M48 35v110h88' fill='none' stroke='%23151b12' stroke-width='19' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--lime:#a3e635;--lime2:#bef264;--ink:#171b14;--muted:#858b80;--paper:#f5f7f1;--white:#fff;--line:#e8ece2;--dark:#20271b;--radius:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}button{cursor:pointer}.app{max-width:520px;margin:0 auto;min-height:100vh;padding:0 18px 110px}.topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 2px 20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.8px;font-size:19px}.logo{width:38px;height:38px;border-radius:13px;background:var(--lime);display:grid;place-items:center}.logo svg{width:23px;height:23px}.top-actions{display:flex;gap:9px}.icon-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:14px;background:#fff;display:grid;place-items:center;color:var(--ink)}.icon-btn svg{width:19px;height:19px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;font-weight:800;color:#78806e}.hero{background:var(--dark);color:#fff;border-radius:29px;padding:25px 23px 22px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff16;border-radius:50%;right:-65px;top:-68px;box-shadow:0 0 0 25px #ffffff08,0 0 0 52px #ffffff05}.hero .eyebrow{color:#c2d0b0}.hero h1{font-size:34px;line-height:1.03;letter-spacing:-1.8px;margin:12px 0 10px;max-width:280px}.hero p{font-size:13px;color:#b8c0b0;margin:0;line-height:1.5}.hero-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:23px;position:relative;z-index:1}.week-count{display:flex;gap:7px;align-items:center;font-size:12px;color:#d8dfd1}.week-count strong{color:var(--lime);font-size:20px}.progress-ring{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--lime) var(--progress,0%),#ffffff20 0);position:relative}.progress-ring:before{content:"";position:absolute;inset:5px;background:var(--dark);border-radius:50%}.progress-ring span{position:relative;font-size:11px;font-weight:800}.section-head{display:flex;align-items:end;justify-content:space-between;margin:27px 2px 13px}.section-head h2{font-size:19px;letter-spacing:-.6px;margin:0}.section-head span{font-size:11px;color:var(--muted);font-weight:650}.day-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.day-tab{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 8px;text-align:left;transition:.2s;color:var(--ink)}.day-tab.active{background:var(--lime);border-color:var(--lime)}.day-tab .day{font-size:10px;text-transform:uppercase;letter-spacing:1.1px;font-weight:850;display:block;color:#68705e}.day-tab strong{font-size:14px;display:block;margin-top:5px;letter-spacing:-.3px}.day-tab small{font-size:10px;color:#7e8577;display:block;margin-top:4px}.day-tab.active small{color:#45512e}.workout-card{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px}.workout-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.workout-type{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:850;color:#77816a}.workout-card h3{font-size:23px;letter-spacing:-.8px;margin:6px 0 4px}.workout-sub{font-size:12px;color:var(--muted)}.tag{background:#f0f5e8;color:#57732c;border-radius:99px;padding:7px 10px;font-size:10px;font-weight:850;white-space:nowrap}.workout-progress{margin:17px 0 5px;display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.bar{height:6px;background:#edf0e8;border-radius:10px;overflow:hidden}.bar span{height:100%;display:block;background:var(--lime);width:0%;border-radius:10px;transition:width .25s}.exercise{padding:16px 0;border-bottom:1px solid #eef0eb}.exercise:last-child{border:0;padding-bottom:2px}.exercise-head{display:flex;gap:12px;align-items:flex-start}.check{width:24px;height:24px;flex:0 0 24px;border:1.5px solid #d8dfd0;border-radius:8px;background:#fff;display:grid;place-items:center;margin-top:1px;color:transparent}.check svg{width:14px;height:14px}.exercise.done .check{background:var(--lime);border-color:var(--lime);color:#1c2512}.exercise-main{flex:1;min-width:0}.exercise-name{font-size:13px;font-weight:800;line-height:1.35}.exercise.done .exercise-name{color:#8c9484;text-decoration:line-through}.exercise-meta{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5}.exercise-how{font-size:11px;line-height:1.55;color:#66705d;background:#f7f9f3;border-radius:11px;padding:9px 10px;margin:10px 0 0 36px}.exercise-how strong{color:#354526}.guide-card{margin-top:14px;background:#f0f6e6;border:1px solid #e2edcf;border-radius:19px;padding:15px}.guide-card h3{font-size:13px;margin:0 0 7px}.guide-card p{font-size:11px;line-height:1.6;color:#66705d;margin:0}.guide-card p+p{margin-top:7px}.sets{display:flex;gap:7px;margin:12px 0 0 36px}.set-pill{width:34px;height:31px;border-radius:10px;border:1px solid var(--line);background:#fafbf8;color:#737b6b;font-size:10px;font-weight:800}.set-pill.done{background:#eff9dc;border-color:#d8efad;color:#46651b}.exercise-foot{margin:9px 0 0 36px;display:flex;align-items:center;justify-content:space-between}.rest-label{font-size:10px;color:#90978a}.rest-button{border:0;background:transparent;color:#5b7d2c;font-size:10px;font-weight:850;padding:5px 0}.bottom-cta{display:flex;gap:9px;margin-top:16px}.primary{flex:1;border:0;background:var(--lime);color:#1a2410;border-radius:15px;padding:14px 16px;font-size:12px;font-weight:900}.secondary{border:1px solid var(--line);background:#fff;border-radius:15px;padding:14px 15px;font-size:12px;font-weight:800;color:var(--ink)}.calendar-card{margin-top:23px;background:#fff;border:1px solid var(--line);border-radius:23px;padding:17px}.calendar-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.calendar-top h3{font-size:15px;margin:0;letter-spacing:-.3px}.month-controls{display:flex;gap:6px}.month-controls button{width:30px;height:30px;border:1px solid var(--line);background:#fafbf8;border-radius:10px;color:var(--ink);display:grid;place-items:center}.month-controls svg{width:14px;height:14px}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.calendar-weekday{text-align:center;font-size:9px;font-weight:850;color:#9aa191;padding:5px 0 7px}.calendar-day{min-height:48px;border:1px solid transparent;background:#fafbf8;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink);padding:5px 1px}.calendar-day .num{font-size:11px;font-weight:750}.calendar-day .workout-mark{font-size:8px;font-weight:900;color:#638b2a;line-height:1}.calendar-day.has-workout{background:#f2f8e9;border-color:#e7f0d9}.calendar-day.today{box-shadow:inset 0 0 0 1.5px #9bd52e}.calendar-day.selected{background:var(--lime);border-color:var(--lime)}.calendar-day.selected .workout-mark{color:#354b18}.calendar-day:disabled{opacity:.3;cursor:default}.calendar-legend{display:flex;gap:14px;margin-top:12px;color:var(--muted);font-size:9px;font-weight:700}.legend-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:5px}.calendar-hint{font-size:10px;color:var(--muted);margin:10px 0 0;line-height:1.5}.reminder-card{margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:23px;padding:18px}.reminder-head{display:flex;gap:12px;align-items:center}.reminder-icon{width:42px;height:42px;background:#f0f7e4;border-radius:14px;display:grid;place-items:center;color:#628b27}.reminder-icon svg{width:20px;height:20px}.reminder-head h3{font-size:14px;margin:0 0 4px}.reminder-head p{font-size:11px;color:var(--muted);margin:0}.reminder-controls{margin-top:17px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.field label{font-size:10px;color:var(--muted);font-weight:800;display:block;margin-bottom:7px}.field input{width:100%;border:1px solid var(--line);border-radius:12px;background:#fafbf8;padding:11px 10px;color:var(--ink);font-size:12px}.toggle-row{display:flex;justify-content:space-between;align-items:center;margin-top:15px;padding-top:14px;border-top:1px solid var(--line)}.toggle-row span{font-size:12px;font-weight:750}.switch{width:43px;height:25px;border:0;border-radius:20px;background:#dce2d5;padding:3px;transition:.2s}.switch:after{content:"";display:block;width:19px;height:19px;border-radius:50%;background:white;transition:.2s}.switch.on{background:var(--lime)}.switch.on:after{transform:translateX(18px);background:#27351a}.note{font-size:10px;line-height:1.5;color:#969d90;margin:12px 0 0}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);padding:12px 22px calc(12px + env(safe-area-inset-bottom));background:#ffffffed;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:space-around;z-index:5}.nav-item{border:0;background:none;color:#92998d;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:9px;font-weight:800}.nav-item svg{width:19px;height:19px}.nav-item.active{color:#5b8225}.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,15px);background:#20271b;color:#fff;padding:12px 16px;border-radius:13px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:9;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}.timer-overlay{position:fixed;inset:0;background:#111a;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.timer-overlay.show{display:flex}.timer-box{background:#fff;border-radius:26px;padding:27px;width:min(330px,100%);text-align:center}.timer-box .eyebrow{margin-bottom:10px}.timer-number{font-size:58px;font-weight:900;letter-spacing:-3px;margin:8px 0 20px}.timer-box button{border:0;border-radius:13px;background:var(--lime);padding:12px 20px;font-weight:850}.timer-box .close{background:#f1f3ed;margin-left:7px}.empty{font-size:12px;color:var(--muted);line-height:1.6;padding:18px 0}.footer{text-align:center;color:#a0a697;font-size:9px;margin:25px 0 0;letter-spacing:.4px}
+@media(min-width:600px){body{padding:20px 0}.app{background:var(--paper)}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#182111" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18h14"/></svg></div>LIMB<span style="color:#91c92e">.</span></div>
+  <div class="top-actions">
+    <button class="icon-btn" id="notifyBtn" aria-label="Enable notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></button>
+    <button class="icon-btn" id="settingsBtn" aria-label="Reminder settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.6-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.6 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.7Z" transform="translate(-1 -1) scale(1.08)"/></svg></button>
+  </div>
+</header>
+<section class="hero">
+  <div class="eyebrow">Your training week</div>
+  <h1>Show up.<br>Get stronger.</h1>
+  <p>Three focused days. One stronger you.<br>Small wins add up.</p>
+  <div class="hero-bottom">
+    <div class="week-count"><strong id="doneCount">0/9</strong><span>exercises completed<br>this week</span></div>
+    <div class="progress-ring" id="progressRing"><span id="progressText">0%</span></div>
+  </div>
+</section>
+<div class="section-head"><h2>Your split</h2><span>3 DAYS / WEEK</span></div>
+<div class="day-tabs" id="dayTabs">
+  <button class="day-tab active" data-day="friday"><span class="day">Friday</span><strong>Push</strong><small>Chest & shoulders</small></button>
+  <button class="day-tab" data-day="saturday"><span class="day">Saturday</span><strong>Pull</strong><small>Back & biceps</small></button>
+  <button class="day-tab" data-day="sunday"><span class="day">Sunday</span><strong>Legs</strong><small>Lower body</small></button>
+</div>
+<section class="calendar-card" id="calendarCard">
+  <div class="calendar-top">
+    <h3>Training calendar</h3>
+    <div class="month-controls">
+      <button id="prevMonth" aria-label="Previous month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button id="nextMonth" aria-label="Next month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </div>
+  <div class="calendar-grid" id="calendarGrid"></div>
+  <div class="calendar-legend"><span><i class="legend-dot"></i>Workout day</span><span>Tap a day to open its plan</span></div>
+  <p class="calendar-hint" id="calendarHint">Your weekly split repeats every Friday, Saturday and Sunday.</p>
+</section>
+<section class="workout-card" id="workoutCard">
+  <div class="workout-top"><div><div class="workout-type" id="workoutType">FRIDAY · PUSH DAY</div><h3 id="workoutTitle">Chest & Shoulders</h3><div class="workout-sub" id="workoutSub">3 exercises · about 30–40 min</div></div><span class="tag" id="workoutTag">UPPER BODY</span></div>
+  <div class="workout-progress"><span>Session progress</span><strong id="sessionCount">0 / 3 done</strong></div><div class="bar"><span id="sessionBar"></span></div>
+  <div id="exerciseList"></div>
+  <div class="guide-card"><h3 id="sessionPurpose">What we’re working on</h3><p id="sessionGuide"></p><p><strong>Before you start:</strong> Warm up for 5–8 minutes with easy movement and a few lighter practice reps. Use a weight you can control with good form.</p><p><strong>When you finish:</strong> Cool down for 3–5 minutes, breathe slowly, and gently stretch the muscles you trained.</p></div>
+  <div class="bottom-cta"><button class="primary" id="finishBtn">Finish workout</button><button class="secondary" id="resetBtn">Reset</button></div>
+</section>
+<section class="reminder-card" id="reminderCard">
+  <div class="reminder-head"><div class="reminder-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>Workout reminders</h3><p>Set your nudge for each training day.</p></div></div>
+  <div class="reminder-controls">
+    <div class="field"><label for="reminderTime">REMINDER TIME</label><input type="time" id="reminderTime" value="15:00"></div>
+    <div class="field"><label for="reminderLead">REMIND ME</label><input type="text" id="reminderLead" value="At workout time" readonly></div>
+  </div>
+  <div class="toggle-row"><span>Friday, Saturday & Sunday</span><button class="switch" id="reminderSwitch" aria-label="Toggle workout reminders"></button></div>
+  <p class="note" id="reminderNote">Turn on reminders and allow notifications. Browser reminders work while this page is open; reliable background or iPhone push reminders need a hosted app with push setup.</p>
+</section>
+<p class="footer">BUILT FOR CONSISTENCY · ONE REP AT A TIME</p>
+</div>
+<nav class="nav">
+  <button class="nav-item active" data-target="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>HOME</button>
+  <button class="nav-item" data-target="calendarCard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>CALENDAR</button>
+  <button class="nav-item" data-target="workoutCard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 5v14M18 5v14M3 9v6M21 9v6M6 12h12"/></svg>WORKOUT</button>
+  <button class="nav-item" data-target="reminderCard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>REMINDERS</button>
+</nav>
+<div class="toast" id="toast"></div>
+<div class="timer-overlay" id="timerOverlay"><div class="timer-box"><div class="eyebrow">REST TIMER</div><div class="timer-number" id="timerNumber">01:00</div><button id="timerPause">Pause</button><button class="close" id="timerClose">Close</button></div></div>
+<script>
+const workouts={
+ friday:{day:"Friday",type:"PUSH DAY",title:"Chest & Shoulders",sub:"3 exercises · about 30–40 min",tag:"UPPER BODY",purpose:"Build your pushing strength",guide:"Today we train your chest and shoulders. These pushing movements build upper-body strength. Move smoothly, keep your core tight, and avoid rushing the reps.",items:[
+  ["Push-Ups or Dumbbell Bench Press","3 sets × 15–20 reps","60 sec rest",60,"Chest, shoulders and triceps. Keep your body straight for push-ups; lower under control, then press the floor away. For dumbbell press, lower weights toward your chest and press up without locking hard." ],
+  ["Dumbbell Overhead Shoulder Press","3 sets × 12–15 reps","60 sec rest",60,"Shoulders and triceps. Start with dumbbells near shoulder height, brace your stomach, press overhead, then lower slowly. Avoid arching your lower back."],
+  ["Dumbbell Lateral Raises","3 sets × 15–20 reps","45 sec rest",45,"Side shoulders. With a slight bend in your elbows, raise the weights out to your sides to about shoulder height. Use light weights and avoid swinging."]
+ ]},
+ saturday:{day:"Saturday",type:"PULL DAY",title:"Back & Biceps",sub:"3 exercises · about 30–40 min",tag:"UPPER BODY",purpose:"Build your pulling strength",guide:"Today we train your back and biceps. Pull with control, keep your shoulders relaxed, and avoid using momentum to move the weight.",items:[
+  ["Dumbbell or Barbell Bent-Over Rows","3 sets × 12–15 reps","60 sec rest",60,"Upper and middle back, plus biceps. Hinge at your hips with a neutral back, pull toward your lower ribs, squeeze your shoulder blades, and lower slowly."],
+  ["Lat Pulldowns, Assisted Pull-Ups, or Band Rows","3 sets × 12–15 reps","60 sec rest",60,"Lats and upper back. Pull your elbows down and toward your sides; control the return. For band rows, keep your chest lifted and pull the band toward your torso."],
+  ["Dumbbell Bicep Curls","3 sets × 15–20 reps","45 sec rest",45,"Biceps. Keep elbows close to your sides, curl without swinging your body, and lower the dumbbells slowly."]
+ ]},
+ sunday:{day:"Sunday",type:"LEG DAY",title:"Legs · High Rep",sub:"3 exercises · about 30–40 min",tag:"LOWER BODY",purpose:"Build strong, balanced legs",guide:"Today we train your quads, glutes, hamstrings, and calves. Keep your movements controlled, use a comfortable range of motion, and keep your balance.",items:[
+  ["Goblet Squats or Bodyweight Squats","3 sets × 15–20 reps","60–75 sec rest",75,"Quads and glutes. Sit your hips down and back, keep your feet planted and chest lifted, then stand by pushing through your whole foot."],
+  ["Alternating Reverse Lunges","3 sets × 12–15 reps per leg","60–75 sec rest",75,"Quads and glutes, with balance work. Step one foot back, lower both knees comfortably, then push through the front foot to stand. Alternate sides."],
+  ["Standing Calf Raises","3 sets × 20–25 reps","45 sec rest",45,"Calves. Rise onto the balls of your feet, pause briefly at the top, and lower your heels slowly. Hold a stable surface if you need balance."]
+ ]}
+};
+let activeDay="friday",timerInterval=null,timerRemaining=60,timerPaused=false;
+const $=id=>document.getElementById(id);
+const readState=()=>{try{return JSON.parse(localStorage.getItem("limb-progress")||"{}")}catch(e){return {}}};
+let state=readState();
+function save(){localStorage.setItem("limb-progress",JSON.stringify(state));}
+function completed(day,index){return !!(state[day]&&state[day][index]&&state[day][index].every(Boolean))}
+function render(){
+ const w=workouts[activeDay],list=$("exerciseList");$("workoutType").textContent=w.day.toUpperCase()+" · "+w.type;$("workoutTitle").textContent=w.title;$("workoutSub").textContent=w.sub;$("workoutTag").textContent=w.tag;$("sessionPurpose").textContent=w.purpose;$("sessionGuide").textContent=w.guide;
+ list.innerHTML="";let doneExercises=0;
+ w.items.forEach((item,i)=>{
+  const sets=(state[activeDay]&&state[activeDay][i])||[false,false,false];if(sets.every(Boolean))doneExercises++;
+  const el=document.createElement("div");el.className="exercise"+(sets.every(Boolean)?" done":"");
+  el.innerHTML=`<div class="exercise-head"><button class="check" aria-label="Mark exercise complete"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></button><div class="exercise-main"><div class="exercise-name"></div><div class="exercise-meta"></div></div></div><div class="exercise-how"></div><div class="sets">${sets.map((v,j)=>`<button class="set-pill ${v?"done":""}" data-set="${j}">SET ${j+1}</button>`).join("")}</div><div class="exercise-foot"><span class="rest-label">${item[2]}</span><button class="rest-button" data-rest="${item[3]}">START REST →</button></div>`;
+  el.querySelector(".exercise-name").textContent=item[0];el.querySelector(".exercise-meta").textContent=item[1];el.querySelector(".exercise-how").innerHTML="<strong>What it works & how to do it:</strong> "+(item[4]||"Move with control and keep good form.");
+  el.querySelector(".check").addEventListener("click",()=>{state[activeDay]??=[];state[activeDay][i]=[true,true,true];save();render();});
+  el.querySelectorAll(".set-pill").forEach(btn=>btn.addEventListener("click",()=>{state[activeDay]??=[];state[activeDay][i]??=[false,false,false];const n=+btn.dataset.set;state[activeDay][i][n]=!state[activeDay][i][n];save();render();}));
+  el.querySelector(".rest-button").addEventListener("click",()=>startTimer(item[3]));list.appendChild(el);
+ });
+ $("sessionCount").textContent=doneExercises+" / 3 done";$("sessionBar").style.width=(doneExercises/3*100)+"%";
+ const all=Object.keys(workouts).reduce((n,d)=>n+workouts[d].items.filter((_,i)=>completed(d,i)).length,0);
+ $("doneCount").textContent=all+"/9";$("progressText").textContent=Math.round(all/9*100)+"%";$("progressRing").style.setProperty("--progress",(all/9*100)+"%");
+ document.querySelectorAll(".day-tab").forEach(b=>b.classList.toggle("active",b.dataset.day===activeDay));
+}
+
+let calendarCursor=new Date();calendarCursor.setDate(1);
+let selectedCalendarDate=new Date();
+function dayKey(date){return ["sunday","monday","tuesday","wednesday","thursday","friday","saturday"][date.getDay()]}
+function renderCalendar(){
+ const grid=$("calendarGrid");grid.innerHTML="";
+ const monthName=calendarCursor.toLocaleDateString(undefined,{month:"long",year:"numeric"});
+ $("calendarCard").querySelector("h3").textContent=monthName;
+ ["M","T","W","T","F","S","S"].forEach(label=>{const el=document.createElement("div");el.className="calendar-weekday";el.textContent=label;grid.appendChild(el)});
+ const first=new Date(calendarCursor.getFullYear(),calendarCursor.getMonth(),1);
+ const offset=(first.getDay()+6)%7;
+ const days=new Date(calendarCursor.getFullYear(),calendarCursor.getMonth()+1,0).getDate();
+ const today=new Date();
+ for(let i=0;i<offset;i++){const blank=document.createElement("div");grid.appendChild(blank)}
+ for(let n=1;n<=days;n++){
+  const date=new Date(calendarCursor.getFullYear(),calendarCursor.getMonth(),n);
+  const weekday=dayKey(date),hasWorkout=["friday","saturday","sunday"].includes(weekday);
+  const isToday=date.toDateString()===today.toDateString();
+  const isSelected=date.toDateString()===selectedCalendarDate.toDateString();
+  const btn=document.createElement("button");btn.className="calendar-day"+(hasWorkout?" has-workout":"")+(isToday?" today":"")+(isSelected?" selected":"");
+  btn.innerHTML=`<span class="num">${n}</span>${hasWorkout?`<span class="workout-mark">${weekday==="friday"?"PUSH":weekday==="saturday"?"PULL":"LEGS"}</span>`:""}`;
+  btn.setAttribute("aria-label",date.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+(hasWorkout?", workout day":""));
+  btn.addEventListener("click",()=>{
+   selectedCalendarDate=new Date(date);
+   if(hasWorkout){activeDay=weekday;render();$("workoutCard").scrollIntoView({behavior:"smooth",block:"start"});$("calendarHint").textContent=date.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+" · "+workouts[weekday].title+" — your workout is ready.";}
+   else{$("calendarHint").textContent=date.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+" · Recovery / rest day. Let your body recover.";}
+   renderCalendar();
+  });
+  grid.appendChild(btn);
+ }
+}
+$("prevMonth").addEventListener("click",()=>{calendarCursor.setMonth(calendarCursor.getMonth()-1);renderCalendar()});
+$("nextMonth").addEventListener("click",()=>{calendarCursor.setMonth(calendarCursor.getMonth()+1);renderCalendar()});
+
+document.querySelectorAll(".day-tab").forEach(b=>b.addEventListener("click",()=>{activeDay=b.dataset.day;render()}));
+$("finishBtn").addEventListener("click",()=>{state[activeDay]??=[];workouts[activeDay].items.forEach((_,i)=>state[activeDay][i]=[true,true,true]);save();render();toast("Workout complete. Nice work!");});
+$("resetBtn").addEventListener("click",()=>{if(confirm("Reset this workout day?")){delete state[activeDay];save();render();toast("Session reset.");}});
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2300)}
+function startTimer(seconds){clearInterval(timerInterval);timerRemaining=seconds;timerPaused=false;$("timerOverlay").classList.add("show");updateTimer();timerInterval=setInterval(()=>{if(!timerPaused){timerRemaining--;updateTimer();if(timerRemaining<=0){clearInterval(timerInterval);$("timerPause").textContent="Done";if("Notification"in window&&Notification.permission==="granted")new Notification("Rest is over",{body:"Back to your next set."});}}},1000);}
+function updateTimer(){$("timerNumber").textContent=String(Math.floor(timerRemaining/60)).padStart(2,"0")+":"+String(timerRemaining%60).padStart(2,"0");}
+$("timerPause").addEventListener("click",()=>{if(timerRemaining<=0){$("timerOverlay").classList.remove("show");return}timerPaused=!timerPaused;$("timerPause").textContent=timerPaused?"Resume":"Pause";});
+$("timerClose").addEventListener("click",()=>{clearInterval(timerInterval);$("timerOverlay").classList.remove("show")});
+document.querySelectorAll(".nav-item").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".nav-item").forEach(x=>x.classList.remove("active"));b.classList.add("active");if(b.dataset.target==="top")window.scrollTo({top:0,behavior:"smooth"});else $(b.dataset.target).scrollIntoView({behavior:"smooth",block:"start"})}));
+$("settingsBtn").addEventListener("click",()=>$("reminderCard").scrollIntoView({behavior:"smooth"}));
+let reminderOn=localStorage.getItem("limb-reminders")==="true";
+function setReminderUI(){$("reminderSwitch").classList.toggle("on",reminderOn);$("reminderSwitch").setAttribute("aria-pressed",String(reminderOn));}
+$("reminderSwitch").addEventListener("click",async()=>{
+ if(!reminderOn){if(!("Notification"in window)){toast("This browser does not support notifications.");return}const p=await Notification.requestPermission();if(p!=="granted"){toast("Allow notifications in browser settings.");return}reminderOn=true;localStorage.setItem("limb-reminders","true");scheduleNextReminder();toast("Reminders enabled.");}
+ else{reminderOn=false;localStorage.setItem("limb-reminders","false");clearTimeout(reminderTimeout);toast("Reminders paused.");}setReminderUI();
+});
+$("notifyBtn").addEventListener("click",async()=>{if(!("Notification"in window)){toast("Notifications are not supported here.");return}const p=await Notification.requestPermission();toast(p==="granted"?"Notifications are allowed.":"Permission not granted.");if(p==="granted"&&!reminderOn){reminderOn=true;localStorage.setItem("limb-reminders","true");setReminderUI();scheduleNextReminder();}});
+$("reminderTime").addEventListener("change",()=>{localStorage.setItem("limb-time",$("reminderTime").value);if(reminderOn)scheduleNextReminder();});
+$("reminderTime").value=localStorage.getItem("limb-time")||"15:00";
+let reminderTimeout=null;
+function scheduleNextReminder(){
+ clearTimeout(reminderTimeout);if(!reminderOn)return;
+ const now=new Date(),[hh,mm]=$("reminderTime").value.split(":").map(Number);
+ const dayMap={5:"friday",6:"saturday",0:"sunday"};let next=null;
+ for(let offset=0;offset<8;offset++){const d=new Date(now);d.setDate(now.getDate()+offset);if(dayMap[d.getDay()]){d.setHours(hh,mm,0,0);if(d>now){next=d;break}}}
+ if(!next)return;const delay=next-now;
+ reminderTimeout=setTimeout(()=>{const key=dayMap[next.getDay()];if(Notification.permission==="granted")new Notification("LIMB · "+workouts[key].day+" workout",{body:"It's training time. Open LIMB and get your session done."});scheduleNextReminder()},delay);
+}
+setReminderUI();render();renderCalendar();
+</script>
+</body>
+</html>
